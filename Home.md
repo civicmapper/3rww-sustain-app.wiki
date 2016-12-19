@@ -8,6 +8,6 @@ This contains some notes about the app's design and our project roadmap.
 
 # To-do
 
-- [] Integrate SUSTAIN legend with layer selector
-- [] fix mobile display issues by converting `index.html` to use [Bootstrap](http://getbootstrap.com/)
-- [] Bundle and minify libraries and stylesheets with [GulpJS](http://gulpjs.com/)
+- [ ] Integrate SUSTAIN legend with layer selector
+- [ ] fix mobile display issues by converting `index.html` to use [Bootstrap](http://getbootstrap.com/)
+- [ ] Bundle and minify libraries and stylesheets with [GulpJS](http://gulpjs.com/)
